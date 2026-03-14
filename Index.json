@@ -1,0 +1,49 @@
+[
+{"name":"Ayaan Khan","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Arif","Mother_name":"Shabana Khatoon","siblings":["Brother: Ali","Sister: Sana"]},
+{"name":"Faizan Ahmad","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Imran","Mother_name":"Rukhsar Khatoon","siblings":["Brother: Sameer","Sister: Saba"]},
+{"name":"Arman Ali","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Salim","Mother_name":"Nafisa Khatoon","siblings":["Brother: Faiz","Sister: Hina"]},
+{"name":"Saif Akhtar","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Rashid","Mother_name":"Farida Khatoon","siblings":["Brother: Adil","Sister: Ayesha"]},
+{"name":"Danish Khan","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Javed","Mother_name":"Nagma Khatoon","siblings":["Brother: Arman","Sister: Zoya"]},
+
+{"name":"Zaid Hussain","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Irfan","Mother_name":"Parveen Khatoon","siblings":["Brother: Danish","Sister: Alina"]},
+{"name":"Rehan Ahmad","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Aftab","Mother_name":"Salma Khatoon","siblings":["Brother: Fahad","Sister: Nida"]},
+{"name":"Sohail Khan","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Aslam","Mother_name":"Razia Khatoon","siblings":["Brother: Sameer","Sister: Mehak"]},
+{"name":"Noman Ali","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Khalid","Mother_name":"Yasmin Khatoon","siblings":["Brother: Saif","Sister: Iqra"]},
+{"name":"Hamza Khan","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohammad Tariq","Mother_name":"Nusrat Khatoon","siblings":["Brother: Shadab","Sister: Afreen"]},
+
+{"name":"Aman Verma","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Rajesh Verma","Mother_name":"Sunita Devi","siblings":["Brother: Rohit","Sister: Pooja"]},
+{"name":"Rohit Kumar","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Suresh Kumar","Mother_name":"Kavita Devi","siblings":["Brother: Mohit","Sister: Neha"]},
+{"name":"Abhishek Singh","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Ramesh Singh","Mother_name":"Anita Devi","siblings":["Brother: Vivek","Sister: Riya"]},
+{"name":"Vikas Yadav","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mahesh Yadav","Mother_name":"Sangeeta Devi","siblings":["Brother: Deepak","Sister: Kajal"]},
+{"name":"Rahul Sharma","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mukesh Sharma","Mother_name":"Rekha Devi","siblings":["Brother: Kunal","Sister: Komal"]},
+
+{"name":"Karan Gupta","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Anil Gupta","Mother_name":"Poonam Gupta","siblings":["Brother: Varun","Sister: Ritu"]},
+{"name":"Varun Mishra","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Pradeep Mishra","Mother_name":"Shalini Mishra","siblings":["Brother: Tarun","Sister: Nidhi"]},
+{"name":"Tarun Pandey","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Sanjay Pandey","Mother_name":"Meena Pandey","siblings":["Brother: Arun","Sister: Sneha"]},
+{"name":"Arjun Thakur","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Dinesh Thakur","Mother_name":"Kamla Devi","siblings":["Brother: Suraj","Sister: Rani"]},
+{"name":"Suraj Patel","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Harish Patel","Mother_name":"Lata Patel","siblings":["Brother: Manish","Sister: Pooja"]},
+
+{"name":"Manish Kumar","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Om Prakash","Mother_name":"Sita Devi","siblings":["Brother: Rakesh","Sister: Kiran"]},
+{"name":"Rakesh Raj","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Ram Raj","Mother_name":"Gita Devi","siblings":["Brother: Mukesh","Sister: Rekha"]},
+{"name":"Mukesh Yadav","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Shiv Yadav","Mother_name":"Anju Devi","siblings":["Brother: Suresh","Sister: Pinky"]},
+{"name":"Suresh Paswan","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Kailash Paswan","Mother_name":"Radha Devi","siblings":["Brother: Raju","Sister: Poonam"]},
+{"name":"Raju Kumar","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Lallan Kumar","Mother_name":"Savita Devi","siblings":["Brother: Chandan","Sister: Babita"]},
+
+{"name":"Chandan Kumar","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Sohan Kumar","Mother_name":"Usha Devi","siblings":["Brother: Guddu","Sister: Sonam"]},
+{"name":"Guddu Raj","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Mohan Raj","Mother_name":"Reena Devi","siblings":["Brother: Pappu","Sister: Neetu"]},
+{"name":"Pappu Yadav","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Raghu Yadav","Mother_name":"Maya Devi","siblings":["Brother: Lalu","Sister: Ruby"]},
+{"name":"Lalu Kumar","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Babu Lal","Mother_name":"Kusum Devi","siblings":["Brother: Sonu","Sister: Soni"]},
+{"name":"Sonu Kumar","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Jagannath Kumar","Mother_name":"Asha Devi","siblings":["Brother: Monu","Sister: Ritu"]},
+
+{"name":"Monu Kumar","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Vijay Kumar","Mother_name":"Lalita Devi","siblings":["Brother: Bablu","Sister: Dolly"]},
+{"name":"Bablu Raj","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Shyam Raj","Mother_name":"Pushpa Devi","siblings":["Brother: Tinku","Sister: Rani"]},
+{"name":"Tinku Kumar","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Hari Kumar","Mother_name":"Kamini Devi","siblings":["Brother: Guddu","Sister: Nitu"]},
+{"name":"Deepak Kumar","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Dev Kumar","Mother_name":"Kanchan Devi","siblings":["Brother: Vivek","Sister: Swati"]},
+{"name":"Vivek Kumar","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Prem Kumar","Mother_name":"Rita Devi","siblings":["Brother: Ajay","Sister: Priti"]},
+
+{"name":"Ajay Kumar","age":21,"city":"Patna","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Naresh Kumar","Mother_name":"Seema Devi","siblings":["Brother: Vijay","Sister: Jyoti"]},
+{"name":"Vijay Kumar","age":22,"city":"Gaya","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Ratan Kumar","Mother_name":"Uma Devi","siblings":["Brother: Sanjay","Sister: Rupa"]},
+{"name":"Sanjay Kumar","age":23,"city":"Muzaffarpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Bharat Kumar","Mother_name":"Indu Devi","siblings":["Brother: Raj","Sister: Seema"]},
+{"name":"Raj Kumar","age":24,"city":"Darbhanga","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Dharam Kumar","Mother_name":"Mala Devi","siblings":["Brother: Mohan","Sister: Kiran"]},
+{"name":"Mohan Kumar","age":25,"city":"Bhagalpur","country":"India","Colification":"B.Tech (Computer Science)","Father_name":"Gopal Kumar","Mother_name":"Aarti Devi","siblings":["Brother: Sohan","Sister: Naina"]}
+]
